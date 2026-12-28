@@ -1,0 +1,201 @@
+[
+  {
+    "id": "P01",
+    "title": "덤프 끝에서 등판을 굽히는 점토 버킷",
+    "problem": {
+      "user": "휠로더 기사",
+      "context": "점토가 남아 다음 적재량 감소",
+      "evidence_ids": [
+        "PE01",
+        "PE06"
+      ]
+    },
+    "concept": "버킷을 기울이면 뒤벽부터 점토를 떼어낸다",
+    "mechanism": "덤프 마지막 각도에서 고정 캠이 유연 내피 뒤를 밀어 국소 곡률을 만들고 복귀 시 펴진다",
+    "alternatives": [
+      "같은 재질 고정 저마찰 내피"
+    ],
+    "difference": "마찰 저감에 순차 박리 추가",
+    "assumptions": [
+      "학교 공구·계측기 대여, 예산은 추정"
+    ],
+    "resources": {
+      "cost_range": "15~25만원",
+      "duration": "8주",
+      "equipment": [
+        "수동 회전통·PE판·캠·힘계·저울"
+      ]
+    },
+    "verification": {
+      "test": "같은 적재량·각속도, 함수율 3단계 각 10회",
+      "metric": "잔토 질량·최대 회전 토크",
+      "pass_condition": "조건별 잔토 30% 이상 감소, 토크 증가 10% 이내"
+    },
+    "risks": [
+      "내피 뒤 끼임·피로, 실물 토압 미확인"
+    ],
+    "evidence_ids": [
+      "PE01",
+      "PE06"
+    ],
+    "gate_status": "unknown"
+  },
+  {
+    "id": "P02",
+    "title": "살수 폭의 빈틈을 남기는 접이식 점검자",
+    "problem": {
+      "user": "아스팔트 롤러 정비사",
+      "context": "노즐이 뿜어도 드럼 일부가 마름",
+      "evidence_ids": [
+        "PE02"
+      ]
+    },
+    "concept": "드럼 폭 방향 물 부족 구간을 한눈에 기록",
+    "mechanism": "탈착식 12칸 집수대에 기준량이 차면 해당 부표가 색 표지를 밀어 올리고 걸쇠가 유지",
+    "alternatives": [
+      "육안과 눈금컵 12개"
+    ],
+    "difference": "노즐별 총량 대신 분사 중첩부까지 동시 판독",
+    "assumptions": [
+      "학교 공구·계측기 대여, 예산은 추정"
+    ],
+    "resources": {
+      "cost_range": "8~15만원",
+      "duration": "8주",
+      "equipment": [
+        "상온 손분무기·투명컵·부표·받침"
+      ]
+    },
+    "verification": {
+      "test": "분사각 틀어짐·부분 막힘·정상 각 10회, 독립 중량 판정",
+      "metric": "부족 칸 적중·점검시간",
+      "pass_condition": "이상 18/20 이상 적중, 정상 오경보 1건 이하, 두 대조군보다 20% 단축"
+    },
+    "risks": [
+      "수평 오차·표지 고착, 고온 적용 제외"
+    ],
+    "evidence_ids": [
+      "PE02"
+    ],
+    "gate_status": "unknown"
+  },
+  {
+    "id": "P03",
+    "title": "진흙째 벗겨 내는 궤도 프레임 덮개",
+    "problem": {
+      "user": "소형 굴착기 정비사",
+      "context": "궤도 안쪽 고정 선반에 흙이 굳음",
+      "evidence_ids": [
+        "PE03",
+        "PE06"
+      ]
+    },
+    "concept": "정지 모형에서 바깥 손잡이로 퇴적물 제거",
+    "mechanism": "고정 선반의 얇은 탄성 덮개를 끝단부터 뒤집어 말아 흙을 받침에 떨어뜨린다",
+    "alternatives": [
+      "경사판과 긴 주걱"
+    ],
+    "difference": "흙 속을 긁는 대신 지지면을 뒤집어 제거",
+    "assumptions": [
+      "학교 공구·계측기 대여, 예산은 추정"
+    ],
+    "resources": {
+      "cost_range": "10~18만원",
+      "duration": "8주",
+      "equipment": [
+        "고정 궤도 모형·탄성판·손잡이·저울"
+      ]
+    },
+    "verification": {
+      "test": "습윤·반건조 점토 각 15회, 덮개 복원 포함",
+      "metric": "청소시간·잔토량·이탈",
+      "pass_condition": "시간 25% 이상 단축, 잔토 증가와 고정부 이탈 0건"
+    },
+    "risks": [
+      "실물 가동부 간섭·돌 끼임 검토 전 확대 보류"
+    ],
+    "evidence_ids": [
+      "PE03",
+      "PE06"
+    ],
+    "gate_status": "unknown"
+  },
+  {
+    "id": "P04",
+    "title": "호스가 쓸린 방향을 기록하는 점검 띠",
+    "problem": {
+      "user": "굴착기 붐 호스 정비사",
+      "context": "복귀한 자세에선 간섭 위치가 사라짐",
+      "evidence_ids": [
+        "PE04"
+      ]
+    },
+    "concept": "동작 후 닿았던 위치와 상대 이동 방향 확인",
+    "mechanism": "무압 튜브 보호포에 번호 격자와 짧은 눕힘 탭을 두어 마찰 방향이 남게 한다",
+    "alternatives": [
+      "분필 전사와 일반 보호포"
+    ],
+    "difference": "마모가 커지기 전 접촉 방향을 읽고 배치 수정 후 재확인",
+    "assumptions": [
+      "학교 공구·계측기 대여, 예산은 추정"
+    ],
+    "resources": {
+      "cost_range": "8~16만원",
+      "duration": "8주",
+      "equipment": [
+        "수동 관절 모형·고무관·천·필름"
+      ]
+    },
+    "verification": {
+      "test": "가림판 뒤 왕복 간섭 30회, 별도 영상 대조",
+      "metric": "위치·최종 방향 동시 적중률, 추적시간",
+      "pass_condition": "27/30 이상 적중, 분필 대비 시간 20% 단축"
+    },
+    "risks": [
+      "왕복 흔적 덮어쓰기·탭 걸림, 내압 평가 불가"
+    ],
+    "evidence_ids": [
+      "PE04"
+    ],
+    "gate_status": "unknown"
+  },
+  {
+    "id": "P05",
+    "title": "역풍 때만 휘어지는 로더 흡기망",
+    "problem": {
+      "user": "휠로더 정비사",
+      "context": "냉각망에 섬유성 이물 축적",
+      "evidence_ids": [
+        "PE05"
+      ]
+    },
+    "concept": "기존 역풍으로 망 표면을 휘어 이물을 턴다",
+    "mechanism": "정풍에는 지지격자가 망을 받치고 역풍에는 여유 길이가 있는 망 조각이 바깥으로 굽어 부착층을 갈라낸다",
+    "alternatives": [
+      "같은 망을 팽팽히 고정한 역풍 청소"
+    ],
+    "difference": "별도 진동기 없이 망 변형과 역풍을 결합",
+    "assumptions": [
+      "학교 공구·계측기 대여, 예산은 추정"
+    ],
+    "resources": {
+      "cost_range": "15~28만원",
+      "duration": "8주",
+      "equipment": [
+        "가드 부착 저전압 송풍기·망·풍속계"
+      ]
+    },
+    "verification": {
+      "test": "밀폐함 내 종이 조각 30회, 동일 역풍 에너지",
+      "metric": "잔류 질량·정풍 유량",
+      "pass_condition": "잔류 30% 이상 감소, 깨끗할 때 정풍 유량 손실 5% 이내"
+    },
+    "risks": [
+      "젖은 이물·망 피로·실물 풍압 미확인"
+    ],
+    "evidence_ids": [
+      "PE05"
+    ],
+    "gate_status": "unknown"
+  }
+]

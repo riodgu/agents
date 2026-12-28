@@ -1,0 +1,202 @@
+[
+  {
+    "id": "M01",
+    "title": "흙을 가장자리부터 떼는 굴착 버킷",
+    "concept": "배토 회전으로 유연한 안판을 뒤부터 차례로 불룩하게 만든다.",
+    "mechanism": "회전축 캠이 안판 뒤 세 줄의 누름봉을 순차로 밀어 접촉면을 좁게 벗긴다.",
+    "difference": "별도 유압 배출기와 달리 버킷 회전에 연동",
+    "problem": {
+      "user": "배관 도랑 굴착 기사",
+      "context": "좁은 버킷에 점토가 남아 재배출",
+      "buyer": "토공사",
+      "evidence_ids": [
+        "HME01",
+        "HME02"
+      ]
+    },
+    "verification": {
+      "test": "점토 수분 3단계 각 10회, 동일 안판 고정형·일괄 밀판과 같은 각도로 비교",
+      "metric": "잔토 질량·최대 축토크·복귀 포함 배토시간",
+      "pass_condition": "고정 대비 잔토 50%·시간 15% 감소, 밀판 대비 토크 20% 감소"
+    },
+    "evidence_ids": [
+      "HME01",
+      "HME02"
+    ],
+    "resources": {
+      "equipment": [
+        "내마모 안판·캠·저울"
+      ],
+      "cost_range": "추가 50만원 내 목표, 견적 미확인",
+      "duration": "8주 가정"
+    },
+    "assumptions": [
+      "60초 내 탁상 비교 시연 목표, 성능·수요 미검증"
+    ],
+    "risks": [
+      "돌 끼임 및 안판 피로"
+    ],
+    "extension": "미니굴착기 도랑 버킷",
+    "gate_status": "unknown"
+  },
+  {
+    "id": "M02",
+    "title": "궤도 하부 진흙을 자르는 청소 손잡이",
+    "concept": "정지한 모형에서 손잡이를 당겨 쌓인 진흙을 조각내 떨어뜨린다.",
+    "mechanism": "경사판 홈에 숨긴 둥근 수지 빗살이 옆으로 이동하며 흙덩이를 나눠 기존 배출구로 민다.",
+    "difference": "경사·개구부에 강제 분리 동작 추가",
+    "problem": {
+      "user": "소형 궤도 로더 정비사",
+      "context": "롤러 사이 굳은 진흙 제거",
+      "buyer": "장비 임대사",
+      "evidence_ids": [
+        "HME03",
+        "HME04"
+      ]
+    },
+    "verification": {
+      "test": "점토·자갈 혼합 30회, 동일 경사 개구부와 맞춤 주걱 비교",
+      "metric": "도구 준비와 복원 포함 잔토 5% 도달 시간·걸림",
+      "pass_condition": "중앙시간 30% 단축, 걸림 0건"
+    },
+    "evidence_ids": [
+      "HME03",
+      "HME04"
+    ],
+    "resources": {
+      "equipment": [
+        "고정 하부 모형·빗살"
+      ],
+      "cost_range": "추가 50만원 내 목표, 견적 미확인",
+      "duration": "8주 가정"
+    },
+    "assumptions": [
+      "60초 내 탁상 비교 시연 목표, 성능·수요 미검증"
+    ],
+    "risks": [
+      "자갈에 의한 홈 폐색·이탈"
+    ],
+    "extension": "소형 굴착기 정비구",
+    "gate_status": "unknown"
+  },
+  {
+    "id": "M03",
+    "title": "살수 노즐 하나가 막혀도 물길을 잇는 롤러",
+    "concept": "양옆 노즐의 물 일부를 가운데 마른 구간으로 흘려 보낸다.",
+    "mechanism": "분사 아래 얕은 가로 수로와 동일 높이 넘침턱을 두고 물이 좌우로 찬 뒤 드럼에 떨어지게 한다.",
+    "difference": "총유량 조절과 별도로 폭 방향 물 분배",
+    "problem": {
+      "user": "아스팔트 롤러 기사",
+      "context": "막힌 노즐 아래 마른 띠 발생 가능",
+      "buyer": "포장사",
+      "evidence_ids": [
+        "HME05",
+        "HME06"
+      ]
+    },
+    "verification": {
+      "test": "손회전 드럼, 중앙 노즐 차단·좌우 경사 3조건 각 10회, 최적 겹침 분사와 비교",
+      "metric": "동일 물량의 건조면적·정상시 물 소비",
+      "pass_condition": "막힘 시 건조면적 절반 이하, 정상 동일 피복 물량 증가 없음"
+    },
+    "evidence_ids": [
+      "HME05",
+      "HME06"
+    ],
+    "resources": {
+      "equipment": [
+        "상온 물·투명 드럼·수로"
+      ],
+      "cost_range": "추가 50만원 내 목표, 견적 미확인",
+      "duration": "8주 가정"
+    },
+    "assumptions": [
+      "60초 내 탁상 비교 시연 목표, 성능·수요 미검증"
+    ],
+    "risks": [
+      "경사 쏠림과 수로 오염, 실제 포장 품질 미검증"
+    ],
+    "extension": "탠덤 롤러",
+    "gate_status": "unknown"
+  },
+  {
+    "id": "M04",
+    "title": "부착구 교체 때 새 천이 나오는 커플러 덮개",
+    "concept": "덮개를 열 때마다 새 천으로 접속면을 닦는다.",
+    "mechanism": "개폐 랙과 일방향 래칫이 양쪽 독립 천 테이프를 한 칸씩 감고 오염면을 격리한다.",
+    "difference": "방진 가드에 일회 통과 닦기 결합",
+    "problem": {
+      "user": "휠로더 부착구 교환 기사",
+      "context": "평면 커플러 접속 전 양면 닦기",
+      "buyer": "장비 보유사",
+      "evidence_ids": [
+        "HME07",
+        "HME08"
+      ]
+    },
+    "verification": {
+      "test": "무압 모형에 색소 도포 30회, 일반 덮개와 수동 새 천 비교",
+      "metric": "잔색 면적·교체 포함 누적시간·천 사용량",
+      "pass_condition": "잔색과 천 사용량 수동 이하, 시간 25% 단축"
+    },
+    "evidence_ids": [
+      "HME07",
+      "HME08"
+    ],
+    "resources": {
+      "equipment": [
+        "더미 접속판·무보풀 천"
+      ],
+      "cost_range": "추가 50만원 내 목표, 견적 미확인",
+      "duration": "8주 가정"
+    },
+    "assumptions": [
+      "60초 내 탁상 비교 시연 목표, 성능·수요 미검증"
+    ],
+    "risks": [
+      "섬유 잔류와 씰 적합성, 유압 검증 제외"
+    ],
+    "extension": "스키드로더 부착구",
+    "gate_status": "unknown"
+  },
+  {
+    "id": "M05",
+    "title": "냉각 그릴을 구간별로 털어내는 역풍 셔터",
+    "concept": "역풍을 세 구간에 차례로 보내고 평상시 셔터를 완전히 연다.",
+    "mechanism": "역풍 때만 손레버로 분할 창을 순차 개방해 좁은 구역의 국소 풍속 상승을 시험한다.",
+    "difference": "기존 전면 역풍에 구역 선택 추가",
+    "problem": {
+      "user": "골재장 휠로더 기사",
+      "context": "후방 그릴 잔해로 청소 반복 가능",
+      "buyer": "골재장 운영사",
+      "evidence_ids": [
+        "HME09",
+        "HME10"
+      ]
+    },
+    "verification": {
+      "test": "밀폐망 안 저전압 팬과 큰 종이 조각 30회, 전면 역풍·고정 좁은 창과 동에너지 비교",
+      "metric": "잔류면적·정상 풍량 손실·청소시간",
+      "pass_condition": "두 대조군 대비 잔류 30% 감소, 풍량 손실 5% 이하, 시간 증가 없음"
+    },
+    "evidence_ids": [
+      "HME09",
+      "HME10"
+    ],
+    "resources": {
+      "equipment": [
+        "보호망 팬·셔터·풍속계"
+      ],
+      "cost_range": "추가 50만원 내 목표, 견적 미확인",
+      "duration": "8주 가정"
+    },
+    "assumptions": [
+      "60초 내 탁상 비교 시연 목표, 성능·수요 미검증"
+    ],
+    "risks": [
+      "압력손실과 셔터 고착, 냉각 성능 미확인"
+    ],
+    "extension": "굴착기 냉각망",
+    "gate_status": "unknown"
+  }
+]

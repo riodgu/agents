@@ -1,0 +1,7 @@
+evidence_id,idea_id,claim,source_type,title,url_or_doi,published_date,access_date,access_scope,location,verification_status,limitations
+HT1,T01,버킷 회전에 따라 경사대와 동력팔이 배출팔 축을 구동한다.,특허,US7260903B2,https://patents.google.com/patent/US7260903B2/en,2007-08-28,2026-12-28,공개 원문 해당 구간,"청구항 1, 공개 US20070101621A1, 패밀리 38002326",해당 내용 확인,리브 박리 효과 미확인
+HT2,T02,패드풋 다짐기 청소장치에 요철 가장자리를 갖는 긴 평판 한 쌍을 쓴다.,특허,US4348134A,https://patents.google.com/patent/US4348134A/en,1982-09-07,2026-12-28,공개 원문 해당 구간,"청구항 1 도입부, 패밀리 22358542",해당 내용 확인,개별 힌지 유사 기술 추가 조사 필요
+HT3,T03,906·907·908 휠로더 냉각부의 이물 제거용 역회전 팬을 안내한다.,제조사,Use the Reversing Fan,https://www.cat.com/en_US/articles/for-owners/compact-wheel-loaders/use-the-reversing.html,미상,2026-12-28,공개 원문 해당 구간,도입부 Build 14A,해당 내용 확인,재흡입 빈도와 포집 효과 미확인
+HT4,T04,도저 하부 점토 축적과 롤러 회전 방해 및 마모 문제를 안내한다.,제조사,Top 3 Dozer Maintenance Tips,https://www.cat.com/en_US/articles/ci-articles/top-3-dozer-maintenance-tips.html,미상,2026-12-28,공개 원문 해당 구간,Carrier rollers 및 3. Keep your undercarriage clean,해당 내용 확인,청소 소요시간과 덮개 설치 공간 미확인
+HT5,T05,진입로와 교차로를 지날 때 눈의 측면 배출을 일시 차단한다.,제조사,Henke Hi-Gate,https://henkemfg.com/higate/,미상,2026-12-28,공개 원문 해당 구간,제품 소개 첫 문단,해당 내용 확인,재개방 뒤 둑 높이 미확인
+HT6,T05,운전석에서 유압 실린더로 눈을 일시 가두는 게이트를 작동한다.,제조사,Brandt Snow Gate,https://www.brandt.ca/Divisions/Equipment-Solutions/Products/Motor-Grader-Attachments/Snow-Gate,미상,2026-12-28,공개 원문 해당 구간,Snow Gate 제품 소개,해당 내용 확인,거리 비례 제어 제공 여부 미확인

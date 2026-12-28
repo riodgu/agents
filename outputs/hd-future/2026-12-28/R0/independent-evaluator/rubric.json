@@ -1,0 +1,55 @@
+{
+  "status": "locked_before_R1",
+  "date": "2026-12-28",
+  "source": "R0/brief.md 및 docs/PROTOCOL.md 평가 기준. 전회 모집·시상 정보는 브리프에서 인용. 외부 원문 재확인 없음.",
+  "basis": "차기 공고 및 공식 배점 미확인. 전회 항목에 동일 가중치를 둔 내부 기준. 8주·추가 50만원 안팎은 설계 비교 가정.",
+  "criteria": [
+    {
+      "id": "creativity",
+      "weight": 25
+    },
+    {
+      "id": "feasibility",
+      "weight": 25
+    },
+    {
+      "id": "industry",
+      "weight": 25
+    },
+    {
+      "id": "growth",
+      "weight": 25
+    }
+  ],
+  "weight_total": 100,
+  "indicators": {
+    "creativity": "건설기계 고유 물리 문제와 기존 제품·전회 수상작 대비 작동 원리 차이",
+    "feasibility": "저에너지 축소모형, 제작 일정·부품비, 1분 시연, 강한 단순 대조군과 정량 기각 기준",
+    "industry": "기종·작업 공정과 사용자, 적용·정비 제약, 시간·비용·위험의 정량 개선 근거",
+    "growth": "실물 확대 시 물리적 한계, 후속 검증, 다른 기종·현장 확장 경로와 경제성"
+  },
+  "score_scale": [
+    "근거로 불충족",
+    "매우 부족",
+    "부분 충족",
+    "주요 요소 충족",
+    "비교 근거와 검증 계획 우수",
+    "직접 검증 근거로 탁월"
+  ],
+  "required_gates": [
+    "eligibility",
+    "safety",
+    "budget_schedule",
+    "required_function",
+    "permissions"
+  ],
+  "gate_checks": {
+    "eligibility": "차기 공고와 팀 자격 확인. 전회 공대생 최대 5인은 참고",
+    "safety": "저에너지 탁상 모형 위험 통제. 실차 개조·기동 금지",
+    "budget_schedule": "실제 예산·장비·인력·기한 충족",
+    "required_function": "차기 주제 및 필수 기능 충족. 전회 지능화·지속가능성·안전편의·미래건설현장 중 하나 이상을 참고",
+    "permissions": "자료·설계·장비 사용 및 공개 권한 확인"
+  },
+  "decision": "fail은 탈락, unknown 또는 null 점수와 미해결 중대 위험은 보류. 전 항목 pass 및 점수 완비 시에만 합산 순위. Σ(점수×배점/5), 동점 공동 순위. 실제 판정 유지하에 설계 실험 우선순위만 별도 비교하며 탈락안과 누락 점수는 제외.",
+  "sensitivity": "각 항목을 번갈아 40%, 나머지 각 20%로 재계산. 한 항목씩 ±1점 범위에서 동점·역전 확인."
+}
